@@ -264,7 +264,7 @@ for (int i = 0; i < cantidad; i++) {
             return 1;
         }
 
-        // Guardar el valor
+        //guardo el valor
         *datos[i].valor = valor;
 
         leidos[i] = 1;
